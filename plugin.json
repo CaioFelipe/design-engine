@@ -23,6 +23,7 @@
   "suggestedPrompts": [
     "Quero criar um site ou app com design impecável — me ajude a escolher o estilo e os componentes",
     "Analise um novo link de design e adicione ao catálogo do Design Engine",
-    "Monte um DESIGN_BLUEPRINT.md e um PROJECT_CHECKLIST.md para o meu projeto atual usando referências do catálogo"
+    "Monte um DESIGN_BLUEPRINT.md e um PROJECT_CHECKLIST.md para o meu projeto atual usando referências do catálogo",
+    "Faça uma auditoria de polimento (motion, mobile-native, stress-test de UI) na minha interface e salve minhas preferências no DESIGN_BLUEPRINT.md"
   ]
 }
